@@ -9,7 +9,7 @@ This service allows to run dockerized command scripts using web API.
 Service provides the following functionality:
 - [Command web API](Docs/api.md) - REST API for running the command.
 
-Command web service is written in ASP.NET (.NET 8).
+Command web service is written in ASP.NET (.NET 11).
 
 The API runs the command configured for the container; the request supplies a
 process key for `{proc}` substitution. Analysis runners use that key to locate

@@ -1,11 +1,11 @@
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS base
 ENV ASPNETCORE_HTTP_PORTS=80
 ENV DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
 ENV ASPNETCORE_hostBuilder:reloadConfigOnChange=false
 WORKDIR /app
 EXPOSE 80
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 WORKDIR /src
 COPY ["Unite.Commands.Web/Unite.Commands.Web.csproj", "Unite.Commands.Web/"]
 RUN dotnet restore "Unite.Commands.Web/Unite.Commands.Web.csproj"

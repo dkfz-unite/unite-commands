@@ -35,3 +35,6 @@ msbuild.wrn
 
 # Visual Studio 2015
 .vs/
+
+# Output of the publish-*.sh scripts; the runner workflows build it, it is not committed.
+/publish/
